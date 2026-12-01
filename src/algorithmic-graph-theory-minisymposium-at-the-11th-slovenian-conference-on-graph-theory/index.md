@@ -19,10 +19,10 @@ hero_credit:
 
 <section class="keynote-speaker" aria-labelledby="keynote-speaker">
   <h2 id="keynote-speaker">Keynote speaker</h2>
-  <div class="keynote-speaker__card">
-    <img src="/assets/images/agt-11-sicgt-workshop/pawel-rzazewski.webp" alt="Paweł Rzążewski" width="280" height="420">
-    <p class="keynote-speaker__name">Paweł Rzążewski</p>
-  </div>
+  <figure class="keynote-speaker__card">
+    <img src="/assets/images/agt-11-sicgt-workshop/pawel-rzazewski.jpg" alt="Paweł Rzążewski" width="1067" height="1600">
+    <figcaption class="keynote-speaker__name">Paweł Rzążewski</figcaption>
+  </figure>
 </section>
 
 <div>
