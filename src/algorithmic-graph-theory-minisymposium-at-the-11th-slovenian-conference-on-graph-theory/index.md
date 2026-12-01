@@ -19,8 +19,10 @@ hero_credit:
 
 <div>
 <strong>Keynote speaker</strong>
-<br>
-To be announced.
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin: 0.75rem 0 1.25rem;">
+  <img src="/assets/images/agt-11-sicgt-workshop/pawel-rzazewski.webp" alt="Paweł Rzążewski" width="180" style="max-width: 100%; height: auto; border-radius: 4px;">
+  <div><strong>Paweł Rzążewski</strong></div>
+</div>
 </div>
 
 <div>
