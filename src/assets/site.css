@@ -163,19 +163,20 @@ figcaption p { margin: 0; }
 .keynote-speaker > h2 { margin: 0 0 .75rem; }
 .keynote-speaker__card {
   display: grid;
-  grid-template-columns: 9rem minmax(0, 1fr);
-  align-items: center;
-  gap: 1.5rem;
-  max-width: 34rem;
-  padding: 1rem;
+  justify-items: center;
+  gap: .85rem;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  padding: 1rem 1.5rem;
   border: 1px solid var(--line);
   border-radius: 5px;
   background: var(--wash);
+  text-align: center;
 }
 .keynote-speaker__card > img {
   display: block;
-  width: 100%;
-  max-width: 9rem;
+  width: 9rem;
   border-radius: 3px;
 }
 .keynote-speaker__name {
@@ -255,14 +256,6 @@ figure.third img { display: block; max-height: 80px; width: auto; max-width: 100
   [class*="notice--"] { padding: 1rem; font-size: .875rem; }
   figure.third { gap: 1.25rem; }
   figure.third img { max-height: 55px; }
-}
-@media (max-width: 480px) {
-  .keynote-speaker__card {
-    grid-template-columns: minmax(0, 1fr);
-    justify-items: center;
-    gap: .85rem;
-    text-align: center;
-  }
 }
 @media (max-width: 360px) {
   .site-header nav { gap: 1.15rem; }
