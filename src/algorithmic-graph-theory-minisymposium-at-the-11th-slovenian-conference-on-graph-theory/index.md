@@ -17,13 +17,13 @@ hero_credit:
 
 <p>Being the intersection of graph theory and computer science, Algorithmic Graph Theory is the study of graph-theoretical problems from a computational perspective. The goal of the Algorithmic Graph Theory minisymposium at the <a target="_blank" href="https://sicgt.si/" rel="noopener noreferrer">11th Slovenian Conference on Graph Theory</a> is to present the spectrum of current research in the area, highlighting relevant open problems and possible techniques for solving them. The topics of interest include (but are not limited to): structural graph theory, graph classes, width parameters, algorithmic metatheorems, parameterized complexity, and approximation algorithms.</p>
 
-<div>
-<strong>Keynote speaker</strong>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin: 0.75rem 0 1.25rem;">
-  <img src="/assets/images/agt-11-sicgt-workshop/pawel-rzazewski.webp" alt="Paweł Rzążewski" width="180" style="max-width: 100%; height: auto; border-radius: 4px;">
-  <div><strong>Paweł Rzążewski</strong></div>
-</div>
-</div>
+<section class="keynote-speaker" aria-labelledby="keynote-speaker">
+  <h2 id="keynote-speaker">Keynote speaker</h2>
+  <div class="keynote-speaker__card">
+    <img src="/assets/images/agt-11-sicgt-workshop/pawel-rzazewski.webp" alt="Paweł Rzążewski" width="280" height="420">
+    <p class="keynote-speaker__name">Paweł Rzążewski</p>
+  </div>
+</section>
 
 <div>
 <strong>Tentative participants</strong> (to be updated; any participants of the conference are welcome to join the minisymposium)
