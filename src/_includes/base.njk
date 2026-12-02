@@ -45,7 +45,18 @@
       </div>
     </aside>{% endif %}
     <main id="main" tabindex="-1">
-      {% if hero %}<header class="hero{% if hero_credit %} hero--credited{% endif %}" style="background-image:linear-gradient(90deg,rgba(12,30,35,.86),rgba(12,30,35,.45)),url('{{ hero }}'){% if hero_position %};background-position:{{ hero_position }}{% endif %}"><h1 id="page-title">{{ title }}</h1>{% if lead %}<p>{{ lead }}</p>{% endif %}</header>{% if hero_credit %}<p class="hero-credit">Photo: <a href="{{ hero_credit.author_url }}">{{ hero_credit.author }}</a> · <a href="{{ hero_credit.license_url }}">{{ hero_credit.license }}</a> · <a href="{{ hero_credit.source_url }}">Source</a></p>{% endif %}{% else %}<header class="page-heading"><h1 id="page-title">{{ title }}</h1></header>{% endif %}
+      {% if hero %}
+        {% if hero_style == 'bright' %}
+          <header class="hero hero--bright">
+            <div class="hero__photo" style="background-image:url('{{ hero }}'){% if hero_position %};background-position:{{ hero_position }}{% endif %}" aria-hidden="true"></div>
+            {% if hero_credit %}<p class="hero-credit">Photo: <a href="{{ hero_credit.author_url }}">{{ hero_credit.author }}</a> · <a href="{{ hero_credit.license_url }}">{{ hero_credit.license }}</a> · <a href="{{ hero_credit.source_url }}">Source</a></p>{% endif %}
+            <h1 id="page-title">{{ title }}</h1>
+            {% if lead %}<p class="hero__lead">{{ lead }}</p>{% endif %}
+          </header>
+        {% else %}
+          <header class="hero{% if hero_credit %} hero--credited{% endif %}" style="background-image:linear-gradient(90deg,rgba(12,30,35,.86),rgba(12,30,35,.45)),url('{{ hero }}'){% if hero_position %};background-position:{{ hero_position }}{% endif %}"><h1 id="page-title">{{ title }}</h1>{% if lead %}<p>{{ lead }}</p>{% endif %}</header>{% if hero_credit %}<p class="hero-credit">Photo: <a href="{{ hero_credit.author_url }}">{{ hero_credit.author }}</a> · <a href="{{ hero_credit.license_url }}">{{ hero_credit.license }}</a> · <a href="{{ hero_credit.source_url }}">Source</a></p>{% endif %}
+        {% endif %}
+      {% else %}<header class="page-heading"><h1 id="page-title">{{ title }}</h1></header>{% endif %}
       <article class="page__content">{{ content | safe }}</article>
     </main>
   </div>

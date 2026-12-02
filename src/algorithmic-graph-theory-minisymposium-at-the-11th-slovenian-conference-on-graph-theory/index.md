@@ -6,6 +6,7 @@ permalink: /algorithmic-graph-theory-minisymposium-at-the-11th-slovenian-confere
 description: Algorithmic Graph Theory minisymposium at the 11th Slovenian Conference on Graph Theory, Bled, Slovenia, 2027.
 lead: 11th Slovenian Conference on Graph Theory, 20–26 June 2027, Bled, Slovenia
 hero: /assets/images/agt-11-sicgt-workshop/lake-bled.webp
+hero_style: bright
 hero_position: center 68%
 hero_credit:
   author: Arne Müseler
